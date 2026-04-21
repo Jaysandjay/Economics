@@ -1,25 +1,55 @@
 import { Link } from "react-router";
+import data from "../../cardData";
 
-export default function ModuleLessonPage1() {
+// Helper: find prev/next lesson across all modules
+function getLessonNav(currentPath) {
+  const all = data.flatMap(m => Object.entries(m.links).map(([label, path]) => ({ label, path, moduleTitle: m.title })));
+  const idx = all.findIndex(l => l.path === "/introduction/introduction");
+  return {
+    prev: idx > 0 ? all[idx - 1] : null,
+    next: idx < all.length - 1 ? all[idx + 1] : null,
+    current: idx,
+    total: all.length,
+    moduleTitle: all[idx]?.moduleTitle,
+  };
+}
+
+export default function Introduction() {
+  const nav = getLessonNav("/introduction/introduction");
+  const progress = Math.round(((nav.current + 1) / nav.total) * 100);
+
   return (
-    <div className="py-2">
+    <div className="lesson-page">
+
+      {/* Breadcrumb */}
+      <div className="lesson-meta">
+        <Link to="/">Modules</Link>
+        <span className="sep">›</span>
+        <span>{nav.moduleTitle}</span>
+        <span className="sep">›</span>
+        <span>Introduction</span>
+      </div>
+
+      {/* Progress bar */}
+      <div className="lesson-progress">
+        <div className="lesson-progress__fill" style={{ width: `${progress}%` }} />
+      </div>
 
       <h2>Introduction</h2>
 
       <p>
-        This course is about people, money, and markets. But, as you will learn, neither money nor markets are physical entities in the traditional sense; they both exist fundamentally in the minds of people. So, really, this course is actually just about people and the things we imagine into reality. But “People” wouldn't be a very catchy course title, would it?
+        This course is about people, money, and markets. But, as you will learn, neither money nor markets are physical entities in the traditional sense; they both exist fundamentally in the minds of people. So, really, this course is actually just about people and the things we imagine into reality. But "People" wouldn't be a very catchy course title, would it?
       </p>
 
-      <figure className="bg-light p-1 d-inline-block">
+      <figure>
         <img
-          src="..\src\assets\modules\module1\image1.png"
-          className="mx-auto d-block"
+          src="/src/assets/modules/module1/image1.png"
           style={{ width: "300px", height: "auto" }}
-          alt=""
+          alt="A marketplace in Dacca in the 18th Century"
         />
         <figcaption>
-          A marketplace in Dacca in the 18th Century. <br />
-          <span style={{ fontSize: "x-small" }}>
+          A marketplace in Dacca in the 18th Century.<br />
+          <span style={{ fontSize: "11px" }}>
             Image by{" "}
             <a href="https://commons.wikimedia.org/wiki/File:The_Chouk_(or_Marketplace)_and_Husseinee_Delaun.jpg">
               Sir Charles D'Oyly, 7th Baronet
@@ -33,7 +63,7 @@ export default function ModuleLessonPage1() {
       </p>
 
       <p>
-        There is a lot we don't know about these things, despite their being fundamental to our lives. Both money and markets are products of the collective imagination of human societies. As a group, we decide to assign a certain object the properties of “money” and we exchange products and money in a fictitious place called “the market.” And yet, while money and markets are abstract concepts that depend on our imagination, it is also true that once we decide to imagine them into being, they both have very real and dramatic impacts on our lives… maybe for better, maybe for worse.
+        There is a lot we don't know about these things, despite their being fundamental to our lives. Both money and markets are products of the collective imagination of human societies. As a group, we decide to assign a certain object the properties of "money" and we exchange products and money in a fictitious place called "the market." And yet, while money and markets are abstract concepts that depend on our imagination, it is also true that once we decide to imagine them into being, they both have very real and dramatic impacts on our lives… maybe for better, maybe for worse.
       </p>
 
       <p>
@@ -58,11 +88,18 @@ export default function ModuleLessonPage1() {
         To get us started and to give you a sense of the kinds of problems we are going to dive into, let's start with a little informal quiz; there are no marks on the line here, this is just for fun!
       </p>
 
-
-      <div className="d-flex flex-row justify-content-end">
-        <Link to={"/introduction/the-modern-capitalist-world"}>
-            <button className="btn btn-primary btn-lg">Next</button>
-        </Link>
+      {/* Lesson nav */}
+      <div className="lesson-nav">
+        {nav.prev && (
+          <Link to={nav.prev.path} className="btn-lesson btn-lesson--outline">
+            ← {nav.prev.label}
+          </Link>
+        )}
+        {nav.next && (
+          <Link to={nav.next.path} className="btn-lesson">
+            {nav.next.label} →
+          </Link>
+        )}
       </div>
 
     </div>
