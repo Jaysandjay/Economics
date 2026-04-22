@@ -37,6 +37,8 @@ body {
   height: var(--nav-h);
   display: flex;
   align-items: center;
+  gap: 10px;
+  justify-content: space-between;
   position: sticky;
   top: 0;
   z-index: 200;
@@ -417,6 +419,11 @@ body {
   background: var(--brand);
   border-radius: 2px;
   transition: width 0.4s ease;
+}
+
+.lesson-page{
+  max-width: 80%;
+  justify-self: center;
 }
 
 .lesson-page h2 {

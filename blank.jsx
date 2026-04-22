@@ -11,7 +11,7 @@ function getLessonNav() {
   );
 
   const idx = all.findIndex(
-    l => l.path === "/studying-economics/"
+    l => l.path === "/our-economic-future/"
   );
 
   return {
@@ -52,7 +52,7 @@ export default function AboutThisCourse() {
 
       <figure>
         <img
-          src="/src/assets/modules/module12/image.png"
+          src="/src/assets/modules/module13/image.png"
           style={{ width: "50%", height: "auto" }}
         />
         <figcaption>

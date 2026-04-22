@@ -6,6 +6,7 @@ export default function Nav() {
       <Link className="nav-brand" to="/">
         Economics
       </Link>
+      <p>Content Created By Tyler Shipley</p>
     </nav>
   )
 }

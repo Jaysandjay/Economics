@@ -5,7 +5,7 @@ const data =[
     "links": {
         "Introduction": "/introduction/introduction",
         "The Modern Capitalist World": "/introduction/the-modern-capitalist-world",
-        "About this Course": "/introducton/about-this-course"
+        "About this Course": "/introduction/about-this-course"
         }
     },
   {
@@ -141,30 +141,30 @@ const data =[
     "title": "Module 12: Adventures in Capitalism",
     "description": "The last few lessons raised some difficult questions about the capitalist system and what it offers for the majority of people who live in it. Does capitalism have a way of answering its critics? In this lesson, we will examine some of the arguments that defenders of capitalism will make to see what validity they might have and what value there might still be in understanding capitalist logic.",
     "links": {
-      "Studying Economics": "/studying-economics/studying-economics",
-      "The Neoclassical School": "/studying-economics/the-neoclassical-school",
-      "Voluntary Market Exchanges": "/studying-economics/voluntary-market-exchanges",
-      "The Magical Market": "/studying-economics/the-magical-market",
-      "Effective Demand": "/studying-economics/effective-demand",
-      "Capitalist Innovation": "/studying-economics/capitalist-innovation",
-      "The Future and the Past": "/studying-economics/the-future-and-the-past",
-      "The Elon Con": "/studying-economics/the-elon-con",
-      "Rewards & Punishments": "/studying-economics/rewards-and-punishments",
-      "The Value of our Labour": "/studying-economics/the-value-of-our-labour"
+      "Studying Economics": "/adventures-in-capitalism/studying-economics",
+      "The Neoclassical School": "/adventures-in-capitalism/the-neoclassical-school",
+      "Voluntary Market Exchanges": "/adventures-in-capitalism/voluntary-market-exchanges",
+      "The Magical Market": "/adventures-in-capitalism/the-magical-market",
+      "Effective Demand": "/adventures-in-capitalism/effective-demand",
+      "Capitalist Innovation": "/adventures-in-capitalism/capitalist-innovation",
+      "The Future and the Past": "/adventures-in-capitalism/the-future-and-the-past",
+      "The Elon Con": "/adventures-in-capitalism/the-elon-con",
+      "Rewards & Punishments": "/adventures-in-capitalism/rewards-and-punishments",
+      "The Value of our Labour": "/adventures-in-capitalism/the-value-of-our-labour"
     }
   },
   {
     "title": "Module 13: Our Economic Future",
     "description": "We wrap up our analysis by tying together some of the threads we have followed across the previous modules, beginning with the question of whether economic change is possible. Assessing the question of so-called human nature, we will examine capitalism in light of the totality of human history and social behaviour to see if it reflects or clashes with human instincts. Finally, we will consider the current moment in capitalism's history and the prospects for a unified working-class movement to change the system.",
     "links": {
-      "Is There Hope?": "/is-there-hope/is-there-hope",
-      "Against Nihilism": "/is-there-hope/against-nihilism",
-      "Human Nature": "/is-there-hope/human-nature",
-      "The Trobriand Islanders": "/is-there-hope/trobriand-islanders",
-      "Market Psychology": "/is-there-hope/market-psychology",
-      "Class and Identity": "/is-there-hope/class-and-identity",
-      "Solidarity and Democracy": "/is-there-hope/solidarity-and-democracy",
-      "Solidarity and the Future": "/is-there-hope/solidarity-and-the-future"
+      "Is There Hope?": "/our-economic-future/is-there-hope",
+      "Against Nihilism": "/our-economic-future/against-nihilism",
+      "Human Nature": "/our-economic-future/human-nature",
+      "The Trobriand Islanders": "/our-economic-future/trobriand-islanders",
+      "Market Psychology": "/our-economic-future/market-psychology",
+      "Class and Identity": "/our-economic-future/class-and-identity",
+      "Solidarity and Democracy": "/our-economic-future/solidarity-and-democracy",
+      "Solidarity and the Future": "/our-economic-future/solidarity-and-the-future"
     }
   }
 ]
